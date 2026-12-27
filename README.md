@@ -168,3 +168,7 @@ Detailed design and engineering notes live in [`doc/`](doc/):
 - Rate limiting and SQLite are single-instance concerns.
 
 These and other follow-ups are tracked in [`doc/MEMORY.md`](doc/MEMORY.md).
+
+## License
+
+[MIT](LICENSE)
